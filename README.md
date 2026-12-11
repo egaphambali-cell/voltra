@@ -2,7 +2,7 @@
 
 **AI generated gym programs.** Voltra builds a weekly training plan from a short profile (level, goal, equipment, training days, injuries), checks it against rule-based safety limits, and lets you track your progress session by session.
 
-![Voltra dashboard](docs/screenshot-1.png)
+![Voltra dashboard](docs/screenshot-program.png)
 
 ## Features
 
@@ -16,9 +16,7 @@
 
 ## Screenshots
 
-| Home | Training program | Plan with an injury |
-|---|---|---|
-| ![Home](docs/screenshot-home.png) | ![Program](docs/screenshot-1.png) | ![Injury](docs/screenshot-2.png) |
+| ![Home](docs/screenshot-home.png) | ![Program](docs/screenshot-program.png) | ![Injury](docs/screenshot-injury.png) |
 
 ## How it works
 
