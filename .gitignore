@@ -1,0 +1,11 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# environments and caches
+venv/
+__pycache__/
+
+# local data and backups
+*.db
+*_lama.json
