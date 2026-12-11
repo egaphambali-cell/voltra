@@ -93,7 +93,7 @@ h4 {padding: 0 0 0.4rem 0;}
                               box-shadow: 0 8px 20px rgba(79,99,240,.35);}
 
 /* ---------- profile card (home only) ---------- */
-.st-key-profile_bar {padding: 1.5rem 1.9rem 1.2rem 1.9rem; margin: 0.9rem 0 1.8rem 0;}
+.st-key-profile_bar {padding: 1.5rem 1.9rem 1.2rem 1.9rem; margin: 0.9rem 0 0 0;}
 .st-key-profile_bar > div {gap: 1rem;}
 .pb-head h4 {margin: 0; padding: 0; font-size: 1.1rem; font-weight: 700;}
 .pb-head p {margin: 0.2rem 0 0.6rem 0; color: #8D8D94; font-size: 0.85rem;}
@@ -715,11 +715,23 @@ if not has_program:
             submitted = r2[1].form_submit_button("Generate program", type="primary", width="stretch")
         st.caption("AI-generated programs are not a substitute for a qualified coach.")
 
+# ---------- Home: how it works ----------
+if not has_program:
+    html(
+        '<div class="card" style="margin-top:0"><h4>How it works</h4>'
+        '<div class="muted" style="font-size:0.95rem;line-height:1.8">'
+        '1. Fill in your level, goal, training days and equipment, then press <b>Generate program</b>.<br>'
+        '2. The AI builds a weekly plan from the guideline documents in <b>knowledge/</b>.<br>'
+        '3. Rule-based safety checks validate the plan, and the AI retries if it fails.<br>'
+        '4. Open a session, tick off exercises as you train and watch your weekly progress update.<br>'
+        '5. Past programs are in the round buttons on the left.</div></div>'
+    )
+
 # ---------- Home: saved programs (open or delete any of them) ----------
 if not has_program:
     saved = list_programs()
     if saved:
-        st.markdown("#### Saved programs")
+        html('<div style="margin: 2rem 0 0.9rem 0; font-size: 1.15rem; font-weight: 700;">Saved programs</div>')
         for item in saved:
             prof = json.loads(item["profile_json"])
             when = dt.datetime.fromisoformat(item["created_at"]).strftime("%d %b %Y, %H:%M")
@@ -744,13 +756,3 @@ if submitted:
 # ---------- Main content ----------
 if has_program:
     render_dashboard(result["program"], result, st.session_state.get("profile", {}))
-else:
-    html(
-        '<div class="card" style="margin-top:1.2rem"><h4>How it works</h4>'
-        '<div class="muted" style="font-size:0.95rem;line-height:1.8">'
-        '1. Fill in your level, goal, training days and equipment, then press <b>Generate program</b>.<br>'
-        '2. The AI builds a weekly plan from the guideline documents in <b>knowledge/</b>.<br>'
-        '3. Rule-based safety checks validate the plan, and the AI retries if it fails.<br>'
-        '4. Open a session, tick off exercises as you train and watch your weekly progress update.<br>'
-        '5. Past programs are in the round buttons on the left.</div></div>'
-    )
