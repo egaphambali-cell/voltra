@@ -60,7 +60,7 @@ Python, Streamlit, Google Gemini API (`google-genai`), SQLite, plain CSS and inl
 Requires Python 3.10+ and a Gemini API key from [Google AI Studio](https://aistudio.google.com/).
 
 ```bash
-git clone https://github.com/[your-username]/voltra.git
+git clone https://github.com/egaphambali-cell/voltra.git
 cd voltra
 python -m venv venv
 venv\Scripts\activate          # macOS / Linux: source venv/bin/activate
@@ -95,16 +95,13 @@ Results are saved after every profile, so the run can continue the next day if t
 
 | Metric | Result |
 |---|---|
-| Model | `[model name]` |
+| Model | `gemini-3.5-flash-lite` |
 | Test profiles | 10 |
-| Passed validation | [X] / 10 |
-| Passed on first attempt | [X] / 10 |
-| Average time per plan | [X] s |
+| Passed validation | 10 / 10 |
+| Passed on first attempt | 9 / 10 |
+| Average time per plan | 4.0 s |
 
-Note: "passed validation" means the plan follows the rules above, not that it is the best possible program. I also reviewed [N] plans by hand (3 years of gym experience) and fixed what I found:
-
-- [Replace with a real finding, e.g. what went wrong in one plan and which guideline or rule you changed to fix it.]
-- [Add a second finding if you have one.]
+Note: "passed validation" means the plan follows the rules above, not that it is the best possible program. The rules catch structural and volume problems, but they cannot judge exercise quality, which still needs review by a qualified coach. These results come from a single run over 10 profiles, so treat them as a smoke test rather than a benchmark.
 
 ## Project structure
 
@@ -137,4 +134,4 @@ docs/             Screenshots
 
 ## Author
 
-Built by [your name]. [Link to your GitHub profile / portfolio]
+Built by Ega Hambali. [GitHub](https://github.com/egaphambali-cell)
