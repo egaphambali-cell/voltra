@@ -1,0 +1,5 @@
+Exercise choices by available equipment:
+- Full gym: squat, leg press, Romanian deadlift, bench press, incline dumbbell press, overhead press, lat pulldown, barbell row, cable row, curl, triceps pushdown, lateral raise.
+- Dumbbells only: goblet squat, lunge, dumbbell Romanian deadlift, floor press or dumbbell bench press, one-arm dumbbell row, dumbbell overhead press, lateral raise, curl, triceps extension.
+- No equipment: push-up and its variations, bodyweight squat, lunge, glute bridge, plank, pike push-up, superman. For pulling, use an inverted row under a sturdy table only if it is safe.
+- Never include exercises that need equipment the user does not have.
